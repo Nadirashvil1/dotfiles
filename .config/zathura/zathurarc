@@ -1,0 +1,12 @@
+include catppuccin-mocha
+set guioptions none
+# Full screen on startup
+set window-fullscreen true
+# Optional: remove window decorations (titlebar, borders) for true fullscreen feel
+set window-h-padding 0
+set window-v-padding 0
+set window-border-width 0
+
+# Optional: zoom to fit width/height automatically
+set adjust-window width  # or "best-fit" or "height"
+set zoom-center true
